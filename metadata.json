@@ -1,0 +1,6 @@
+{
+  "name": "L'abeille D'or",
+  "description": "The Golden Standard of Lebanese Pastries. Order signature sweets, discover our rich heritage since 1951, and enjoy premium gourmet desserts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
